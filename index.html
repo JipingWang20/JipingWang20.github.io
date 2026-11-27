@@ -617,8 +617,8 @@
         <h3>Statistical Analysis of <em>Spatial Transcriptomics</em> Data</h3>
         <p class="authors"><span class="me">Jiping Wang</span></p>
         <p class="venue"><strong>In progress</strong> · 2026</p>
-        <p class="desc">Reproduced a 2026 method for ligand–receptor inference in spatial transcriptomics (Visium, Stereo-seq, MERFISH) and benchmarked it against SpatialDM, LIANA+, MERINGUE and Copulacci, matching the paper's quality-control counts and negative-control results. Currently extending the method to handle zero-inflated counts and adding a classification step.</p>
-        <div class="tags"><span class="tag">spatial transcriptomics</span><span class="tag">ligand–receptor</span><span class="tag">zero-inflated counts</span></div>
+        <p class="desc">Reproduced a state-of-the-art spatial co-expression method (CONCISE) across multiple spatial transcriptomics platforms and benchmarked its power and false-positive control against four competing methods on datasets of up to 81,236 cells. Developing a framework that accounts for heterogeneous means, variances, and spatial associations; preliminary simulations reduce type I error from 39% to 5% under known cell-type compositions.</p>
+        <div class="tags"><span class="tag">spatial transcriptomics</span><span class="tag">co-expression</span><span class="tag">CONCISE</span></div>
       </div>
     </div>
 
@@ -655,7 +655,7 @@
         <p class="authors"><span class="me">Jiping Wang</span>, Qing Mai, Xin Zhang</p>
         <p class="venue"><strong>In preparation</strong> · 2026</p>
         <p class="desc">Feature screening for classes organized in a hierarchy. HierSIS screens at every node of the class tree, with sure screening guarantees that generalize Fan &amp; Song (2010).</p>
-        <p class="result"><strong>Result:</strong> higher true-signal recovery than flat SIS and penalized competitors for p up to 5,000; on 152k PBMC single cells (24 types in 11 classes) it improves macro-F1 and balanced error rate over mrMLR.</p>
+        <p class="result"><strong>Result:</strong> higher true-signal recovery than flat SIS and penalized competitors for p up to 5,000; on 152k PBMC single cells (24 types in 11 classes) it improves macro-F1 by 0.02 and lowers balanced error rate by 0.03 over mrMLR.</p>
         <div class="tags"><span class="tag">HierSIS</span><span class="tag">multinomial</span><span class="tag">scRNA-seq</span></div>
       </div>
     </div>
@@ -728,10 +728,10 @@
       <h3><em>Genentech</em></h3>
       <p class="role">Product Development &amp; Data Science Intern</p>
       <ul>
-        <li>Simulated <strong>longitudinal visual field data</strong> to augment limited real-world datasets, enabling large-scale evaluation of experimental designs and statistical endpoints.</li>
-        <li>Quantified trade-offs across experimental designs and demonstrated that <strong>cluster-based designs reduced required sample sizes by 40%</strong>.</li>
-        <li>Developed and evaluated <strong>slope-based progression endpoints</strong> against established event-based metrics, improving sensitivity to progression and enabling earlier detection.</li>
-        <li>Implemented statistical models, including piecewise linear regression, hierarchical Bayesian models, and AGIS, to analyze pointwise visual field measurements and quantify progression patterns.</li>
+        <li>Developed a <strong>large-scale simulation framework</strong> for multivariate longitudinal data, enabling systematic evaluation of experimental designs, statistical models, and performance metrics.</li>
+        <li>Quantified trade-offs across experimental designs, demonstrating a <strong>40% reduction in required sample sizes</strong> using cluster-based designs.</li>
+        <li>Developed and benchmarked <strong>regression-based progression metrics</strong> against conventional event-based approaches, improving detection sensitivity and enabling earlier identification of progression.</li>
+        <li>Implemented piecewise linear regression and <strong>hierarchical Bayesian models</strong> to characterize heterogeneous temporal patterns in longitudinal data.</li>
       </ul>
     </div>
   </div>
@@ -742,9 +742,9 @@
       <h3><em>Ocular Therapeutix</em></h3>
       <p class="role">Biostatistics Intern</p>
       <ul>
-        <li>Conducted <strong>simulation studies in R</strong> to evaluate statistical models for longitudinal data under varying treatment-effect scenarios.</li>
-        <li>Generated and analyzed simulated longitudinal datasets with repeated measurements, evaluating model performance through hypothesis testing and treatment-effect estimation.</li>
-        <li>Applied <strong>linear mixed-effects models</strong> with treatment, time, treatment-by-time interactions, and baseline covariates to assess differences between experimental groups.</li>
+        <li>Designed and implemented <strong>Monte Carlo simulations in R</strong> to evaluate statistical model performance under varying treatment-effect scenarios.</li>
+        <li>Developed longitudinal models using <strong>mixed-effects regression</strong>, accounting for temporal dependencies, interaction effects, and baseline covariates.</li>
+        <li>Implemented <strong>multiple imputation</strong> and sensitivity analysis to evaluate the robustness of inference under different missing data mechanisms.</li>
       </ul>
     </div>
   </div>
@@ -789,16 +789,16 @@
   <h2>Skills</h2>
   <div class="skills-grid">
     <div class="skills-cat">Programming</div>
-<div class="skills-list chips"><span class="hi">Python</span><span class="hi">R</span><span class="">SQL</span><span class="">MATLAB</span><span class="">NumPy / pandas</span><span class="">scikit-learn</span><span class="">SciPy</span><span class="">tidyverse</span><span class="">ggplot2</span></div>
+<div class="skills-list chips"><span class="hi">Python</span><span class="hi">R</span><span class="">SQL</span><span class="">SAS</span><span class="">MATLAB</span><span class="">NumPy / pandas</span><span class="">scikit-learn</span><span class="">SciPy</span></div>
 
     <div class="skills-cat">ML / Deep Learning</div>
-<div class="skills-list chips"><span class="hi">PyTorch</span><span class="">Hugging Face Transformers</span><span class="">NLP</span><span class="hi">LLMs & agents</span></div>
+<div class="skills-list chips"><span class="hi">PyTorch</span><span class="">Hugging Face Transformers</span><span class="">TRL</span><span class="">NLP</span><span class="hi">LLMs & agents</span><span class="">LLM fine-tuning (LoRA / PEFT)</span><span class="">Reinforcement learning</span></div>
 
     <div class="skills-cat">Statistical Learning &amp; Quantitative Methods</div>
 <div class="skills-list chips"><span class="">Statistical modeling</span><span class="">Simulation</span><span class="hi">Low-rank regression</span><span class="hi">Tensor decomposition (t-SVD)</span><span class="hi">Feature screening</span><span class="">Convex optimization (ADMM, proximal gradient)</span></div>
 
     <div class="skills-cat">Applied Statistics</div>
-<div class="skills-list chips"><span class="hi">Mixed models</span><span class="">Longitudinal analysis</span><span class="">Survival analysis</span><span class="">Bayesian hierarchical models</span><span class="">Missing data & sensitivity analysis</span><span class="hi">Experimental design</span></div>
+<div class="skills-list chips"><span class="hi">Mixed models</span><span class="">Longitudinal analysis</span><span class="">Survival analysis</span><span class="">Bayesian hierarchical models</span><span class="">Missing data & sensitivity analysis</span><span class="hi">Experimental design</span><span class="">A/B testing</span><span class="">Causal inference</span><span class="">Time series</span></div>
 
     <div class="skills-cat">Infrastructure</div>
 <div class="skills-list chips"><span class="">HPC / SLURM</span><span class="">Git</span><span class="">LaTeX</span><span class="">Bash</span></div>
@@ -806,7 +806,7 @@
 </section>
 
 <footer>
-  <a href="mailto:wangjiping44@gmail.com">wangjiping44@gmail.com</a> &nbsp;·&nbsp; Last updated Oct 2026
+  <a href="mailto:wangjiping44@gmail.com">wangjiping44@gmail.com</a> &nbsp;·&nbsp; Last updated Nov 2026
 </footer>
 
 </div>
